@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reserve a Table – Swami Pure Veg, Manchar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="reservation">
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">Swami Pure Veg <span>Pure • Tasty • Healthy</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"       data-page="home">Home</a></li>
+      <li><a href="about.html"       data-page="about">About Us</a></li>
+      <li><a href="menu.html"        data-page="menu">Menu</a></li>
+      <li><a href="contact.html"     data-page="contact">Contact</a></li>
+      <li><a href="reservation.html" data-page="reservation" class="nav-cta">Reserve Table</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">🌿 About Us</a>
+  <a href="menu.html">🍽️ Menu</a>
+  <a href="contact.html">📞 Contact</a>
+  <a href="reservation.html">📅 Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<div class="res-hero">
+  <div class="container">
+    <span class="section-tag">Table Booking</span>
+    <h1 class="section-title">Reserve Your Table</h1>
+    <div class="divider divider-center"></div>
+    <p class="section-subtitle" style="margin:0 auto;">Book your table in advance and enjoy a hassle-free dining experience. We'll confirm your reservation within a few hours.</p>
+  </div>
+</div>
+
+<!-- FORM -->
+<section style="background:#fff;">
+  <div class="container">
+
+    <div class="booking-form">
+      <div style="margin-bottom:36px;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--green-dark);margin-bottom:8px;">Fill in Your Details</h3>
+        <p style="color:var(--muted);font-size:.9rem;">All fields marked * are required. We'll call you to confirm.</p>
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="res-name" placeholder="e.g. Ramesh Pawar"/>
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="res-phone" placeholder="+91 98765 43210"/>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="Optional — for confirmation email"/>
+        </div>
+        <div class="form-group">
+          <label>Number of Guests *</label>
+          <select id="res-guests">
+            <option value="">— Select Guests —</option>
+            <option>1 Person</option>
+            <option>2 Persons</option>
+            <option>3 Persons</option>
+            <option>4 Persons</option>
+            <option>5 Persons</option>
+            <option>6 Persons</option>
+            <option>7-10 Persons</option>
+            <option>10-20 Persons (Group Booking)</option>
+            <option>20+ Persons (Event / Party)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date *</label>
+          <input type="date" id="res-date"/>
+        </div>
+        <div class="form-group">
+          <label>Preferred Time *</label>
+          <select id="res-time">
+            <option value="">— Select Time —</option>
+            <optgroup label="Breakfast">
+              <option>7:00 AM – 7:30 AM</option>
+              <option>7:30 AM – 8:00 AM</option>
+              <option>8:00 AM – 8:30 AM</option>
+              <option>8:30 AM – 9:00 AM</option>
+              <option>9:00 AM – 9:30 AM</option>
+              <option>9:30 AM – 10:00 AM</option>
+            </optgroup>
+            <optgroup label="Lunch">
+              <option>12:00 PM – 12:30 PM</option>
+              <option>12:30 PM – 1:00 PM</option>
+              <option>1:00 PM – 1:30 PM</option>
+              <option>1:30 PM – 2:00 PM</option>
+              <option>2:00 PM – 2:30 PM</option>
+            </optgroup>
+            <optgroup label="Dinner">
+              <option>7:00 PM – 7:30 PM</option>
+              <option>7:30 PM – 8:00 PM</option>
+              <option>8:00 PM – 8:30 PM</option>
+              <option>8:30 PM – 9:00 PM</option>
+              <option>9:00 PM – 9:30 PM</option>
+              <option>9:30 PM – 10:00 PM</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Occasion</label>
+          <select>
+            <option value="">— Select Occasion —</option>
+            <option>Regular Dining</option>
+            <option>Birthday Celebration</option>
+            <option>Anniversary</option>
+            <option>Family Get-Together</option>
+            <option>Business Lunch/Dinner</option>
+            <option>Festival Celebration</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Seating Preference</label>
+          <select>
+            <option value="">— No Preference —</option>
+            <option>Indoor – AC Seating</option>
+            <option>Indoor – Regular</option>
+            <option>Outdoor / Garden Area</option>
+            <option>Private Dining Area</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Dietary Requirements</label>
+          <select>
+            <option>Standard Pure Veg</option>
+            <option>Jain Food (No Root Vegetables)</option>
+            <option>No Onion / No Garlic</option>
+            <option>Diabetic-Friendly</option>
+            <option>Low Spice</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>How Did You Hear About Us?</label>
+          <select>
+            <option value="">— Optional —</option>
+            <option>Google Search</option>
+            <option>Friend / Family Recommendation</option>
+            <option>Instagram / Facebook</option>
+            <option>Passing By (Manchar Road)</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label>Special Requests or Notes</label>
+          <textarea placeholder="Any special arrangements, dietary needs, decoration requests, or anything else you'd like us to know..."></textarea>
+        </div>
+      </div>
+      <div class="form-submit">
+        <button class="btn btn-primary" onclick="submitReservation()">✓ &nbsp;Confirm Reservation</button>
+        <p class="form-note">📞 We'll call you within a few hours to confirm.</p>
+      </div>
+      <div class="success-msg" id="res-success">
+        <div class="check">✅</div>
+        <h4>Table Reserved!</h4>
+        <p>Shukriya! Aapka table booking request mil gaya hai. Hum jald hi aapko call karke confirm karenge. Aapka swagat hai! 🙏</p>
+      </div>
+    </div>
+
+    <div class="res-info-strip">
+      <div class="res-info-box">
+        <div class="ri-icon">📞</div>
+        <strong>Call to Book</strong>
+        <p>+91 92840 00386</p>
+      </div>
+      <div class="res-info-box">
+        <div class="ri-icon">⏰</div>
+        <strong>Opening Hours</strong>
+        <p>8 AM – 10 PM Daily</p>
+      </div>
+      <div class="res-info-box">
+        <div class="ri-icon">👨‍👩‍👧‍👦</div>
+        <strong>Group Bookings</strong>
+        <p>Parties up to 50+ guests</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <div class="container">
+    <h2>Can't Wait? Just Walk In!</h2>
+    <p>We welcome walk-in guests every day. Come as you are — we'll make you feel at home.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn btn-white"   href="menu.html">🍽️ Browse Menu First</a>
+      <a class="btn btn-outline" style="border-color:rgba(255,255,255,.6);color:#fff;" href="contact.html">📍 Get Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" style="display:inline-flex;margin-bottom:16px;"><div class="logo-icon">🌿</div><div class="logo-text" style="color:#fff;">Swami Pure Veg <span style="color:rgba(255,255,255,.45);">Pure • Tasty • Healthy</span></div></a>
+        <p>100% Pure Vegetarian restaurant serving authentic Maharashtrian, South Indian, Punjabi, Chinese & Jain food at Tamblemala, Manchar.</p>
+        <div class="footer-social"><a href="#">f</a><a href="https://www.instagram.com/swami_pure_veg_restarant_/" target="_blank">IG</a><a href="#">▶</a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="reservation.html">Reserve Table</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Our Menu</h4><ul><li><a href="menu.html">South Indian</a></li><li><a href="menu.html">Indian Starters</a></li><li><a href="menu.html">Chinese</a></li><li><a href="menu.html">Main Course</a></li><li><a href="menu.html">Jain Food</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a>Manchar Bypass, Pune-Nashik Hwy</a></li><li><a>Tamblemala, Manchar 412405</a></li><li><a href="tel:+919284000386">+91 92840 00386</a></li><li><a href="/cdn-cgi/l/email-protection#274e494148675450464a4e57525542514240094e49"><span class="__cf_email__" data-cfemail="b3daddd5dcf3c0c4d2dedac3c6c1d6c5d6d49ddadd">[email&#160;protected]</span></a></li><li><a href="mailto:swamipureveg@gmail.com">swamipureveg@gmail.com</a></li><li><a>Open: 7 AM – 11 PM Daily</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Swami Pure Veg. All rights reserved. 🌿 100% Pure Vegetarian</p><d

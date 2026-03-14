@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swami Pure Veg – Authentic Vegetarian Restaurant, Manchar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="home">
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">Swami Pure Veg <span>Pure • Tasty • Healthy</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"       data-page="home">Home</a></li>
+      <li><a href="about.html"       data-page="about">About Us</a></li>
+      <li><a href="menu.html"        data-page="menu">Menu</a></li>
+      <li><a href="contact.html"     data-page="contact">Contact</a></li>
+      <li><a href="reservation.html" data-page="reservation" class="nav-cta">Reserve Table</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">🌿 About Us</a>
+  <a href="menu.html">🍽️ Menu</a>
+  <a href="contact.html">📞 Contact</a>
+  <a href="reservation.html">📅 Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<section class="hero pattern-bg">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <div class="veg-dot"></div>
+        100% Pure Vegetarian · Pune-Nashik Highway, Manchar
+      </div>
+      <h1>Authentic Flavours,<br><em>Pure from the Heart</em></h1>
+      <p>From sizzling South Indian dosas to rich Punjabi curries, delectable Chinese starters to traditional Maharashtrian thalis — Swami Pure Veg brings the finest vegetarian cuisine to your table in Tamblemala, Manchar.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="reservation.html">📅 Reserve a Table</a>
+        <a class="btn btn-outline"  href="contact.html">📞 Contact Us</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">4.2★</div><div class="stat-label">Google Rating</div></div>
+        <div><div class="stat-num">75+</div><div class="stat-label">Google Reviews</div></div>
+        <div><div class="stat-num">6</div><div class="stat-label">Cuisine Types</div></div>
+        <div><div class="stat-num">100%</div><div class="stat-label">Pure Veg</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-img-placeholder">
+          <div class="icon">🍽️</div>
+          <p>Pure Vegetarian Delights</p>
+        </div>
+        <div class="hero-float">
+          <div class="float-icon">🏆</div>
+          <div class="float-text"><strong>Best Pure Veg</strong><span>Manchar Region</span></div>
+        </div>
+        <div class="hero-float-rating">
+          <div class="stars">★★★★☆</div>
+          <div class="rating-text">4.2 / 5.0 · 75 Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUISINE TYPES -->
+<section class="bg-white">
+  <div class="container">
+    <div class="text-center" style="max-width:560px;margin:0 auto;">
+      <span class="section-tag">What We Serve</span>
+      <h2 class="section-title">A World of Vegetarian Cuisine</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">We bring together the best of India's diverse regional cuisines — all prepared fresh, all 100% vegetarian, and all bursting with authentic flavour.</p>
+    </div>
+    <div class="cuisine-grid">
+      <div class="cuisine-card">
+        <div class="c-icon">🥘</div>
+        <div class="c-title">Maharashtrian</div>
+        <div class="c-desc">Traditional local flavours — misal, usal, pithla bhakri, and more cooked with the soul of Maharashtra.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+      <div class="cuisine-card">
+        <div class="c-icon">🫓</div>
+        <div class="c-title">South Indian</div>
+        <div class="c-desc">Crispy dosas, soft idlis, fluffy uttapas and vadas — straight from the South, served with fresh sambar and chutneys.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+      <div class="cuisine-card">
+        <div class="c-icon">🍛</div>
+        <div class="c-title">Punjabi</div>
+        <div class="c-desc">Rich, creamy paneer dishes, handis, masalas and more — the bold, hearty flavours of North India.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+      <div class="cuisine-card">
+        <div class="c-icon">🥡</div>
+        <div class="c-title">Chinese</div>
+        <div class="c-desc">Indo-Chinese starters, soups and mains — Manchurian, chilli, crispy and hotpan dishes made to perfection.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+      <div class="cuisine-card">
+        <div class="c-icon">🥗</div>
+        <div class="c-title">Jain Food</div>
+        <div class="c-desc">Specially prepared Jain meals — no root vegetables, prepared with utmost care for our Jain guests.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+      <div class="cuisine-card">
+        <div class="c-icon">🧃</div>
+        <div class="c-title">Juice Bar & Ice Cream</div>
+        <div class="c-desc">Fresh-pressed juices, milkshakes, and delicious ice creams to round off your perfect meal.</div>
+        <a class="c-tag" href="menu.html">→ View Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED DISHES -->
+<section class="bg-cream pattern-bg">
+  <div class="container">
+    <div class="text-center" style="max-width:540px;margin:0 auto;">
+      <span class="section-tag">Guest Favourites</span>
+      <h2 class="section-title">Most Loved Dishes</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Our guests keep coming back for these — the dishes that define the Swami Pure Veg experience.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#fff3cd,#ffe0a0);">🥞
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Masala Dosa</div>
+          <div class="dish-desc">Golden crispy dosa filled with spiced potato stuffing, served with sambar and coconut chutney.</div>
+          <div class="dish-footer"><div class="dish-price">₹80</div><div class="dish-cat">South Indian</div></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#ffe0c0,#ffc890);">🍛
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Paneer Butter Masala</div>
+          <div class="dish-desc">Soft paneer cubes in a rich, velvety tomato-butter gravy — the undisputed king of North Indian veg curries.</div>
+          <div class="dish-footer"><div class="dish-price">₹200</div><div class="dish-cat">Punjabi</div></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#d4edda,#b8ddbf);">🥦
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Veg Manchurian Gravy</div>
+          <div class="dish-desc">Crispy vegetable balls in a tangy, spicy, Indo-Chinese gravy — a crowd favourite starter or side.</div>
+          <div class="dish-footer"><div class="dish-price">₹160</div><div class="dish-cat">Chinese</div></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#fff0d0,#ffe0a0);">🫕
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Mushroom Handi</div>
+          <div class="dish-desc">Succulent mushrooms slow-cooked in a signature handi with aromatic spices and rich gravy.</div>
+          <div class="dish-footer"><div class="dish-price">₹270</div><div class="dish-cat">Main Course</div></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#e8f5e9,#c8e6cc);">🧆
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Kaju Paneer Handi</div>
+          <div class="dish-desc">Premium cashew and paneer cooked together in an indulgent, creamy handi gravy — a true celebration dish.</div>
+          <div class="dish-footer"><div class="dish-price">₹300</div><div class="dish-cat">Main Course</div></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img" style="background:linear-gradient(135deg,#fff3cd,#ffe8b0);">🧅
+          <div class="veg-badge"></div>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">Onion Bhaji</div>
+          <div class="dish-desc">Crispy golden onion fritters spiced with green chilli and coriander — the perfect tea-time starter.</div>
+          <div class="dish-footer"><div class="dish-price">₹50</div><div class="dish-cat">Appetizer</div></div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a class="btn btn-primary" href="menu.html">View Full Menu →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Pure Food, Pure Love, Pure Service</h2>
+        <div class="divider"></div>
+        <p style="color:rgba(255,255,255,.6);font-size:1.05rem;line-height:1.75;">At Swami Pure Veg, we believe that good food is made with devotion. Every dish is freshly prepared, every ingredient is carefully sourced, and every guest is treated like family.</p>
+        <div class="why-list">
+          <div class="why-item"><div class="why-num">01</div><div class="why-item-text"><strong>100% Pure Vegetarian</strong><p>No eggs, no non-veg — ever. Our kitchen is fully dedicated to pure vegetarian cooking, making us safe for all families including Jain guests.</p></div></div>
+          <div class="why-item"><div class="why-num">02</div><div class="why-item-text"><strong>Fresh & Hygienic Kitchen</strong><p>Every dish is prepared fresh to order. We maintain the highest hygiene standards so your meal is always clean, safe, and delicious.</p></div></div>
+          <div class="why-item"><div class="why-num">03</div><div class="why-item-text"><strong>6 Cuisines Under One Roof</strong><p>Maharashtrian, South Indian, Punjabi, Chinese, Jain, and Pav Bhaji — a complete culinary experience for the whole family.</p></div></div>
+          <div class="why-item"><div class="why-num">04</div><div class="why-item-text"><strong>Family-Friendly Atmosphere</strong><p>Spacious seating, a kids' play area, and warm hospitality — the perfect spot for family outings, celebrations, and events.</p></div></div>
+        </div>
+      </div>
+      <div class="why-visual">
+        <div class="why-visual-ph">
+          <div class="big-icon">🌿</div>
+          <p>Pure Vegetarian Since Day One</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-white">
+  <div class="container">
+    <div class="text-center" style="max-width:540px;margin:0 auto;">
+      <span class="section-tag">Guest Reviews</span>
+      <h2 class="section-title">What Our Guests Say</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Masala dosa yahaan ka sabse best hai! Manchar aate hain toh Swami Pure Veg mein zaroor rukate hain. Ekdum ghar jaisa swad milta hai. Highly recommended for families!</p>
+        <div class="testi-author"><div class="testi-avatar">S</div><div><div class="testi-name">Santosh Pawar</div><div class="testi-role">★★★★★ &nbsp;South Indian</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Paneer Handi aur Kaju Paneer Handi dono must try hain. Staff bahut friendly hai, khana fresh milta hai. Prices bhi bohot reasonable hain for such quality food.</p>
+        <div class="testi-author"><div class="testi-avatar">P</div><div><div class="testi-name">Priya Kulkarni</div><div class="testi-role">★★★★★ &nbsp;Punjabi</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Jain food ka option bahut acha hai yahaan. Pure veg guarantee ke saath Jain food bhi milna bohot badi baat hai. Our entire family loves this place. Great ambiance too!</p>
+        <div class="testi-author"><div class="testi-avatar">R</div><div><div class="testi-name">Rekha Shah</div><div class="testi-role">★★★★★ &nbsp;Jain Food</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="container">
+    <h2>Hungry? Come Visit Us Today!</h2>
+    <p>Tamblemala, Manchar, Maharashtra 412405 — Open Daily: 7 AM – 11 PM | Pune-Nashik Highway, Manchar</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn btn-white"    href="reservation.html">📅 Reserve a Table</a>
+      <a class="btn btn-outline" style="border-color:rgba(255,255,255,.6);color:#fff;" href="menu.html">🍽️ View Full Menu</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" style="display:inline-flex;margin-bottom:16px;">
+          <div class="logo-icon">🌿</div>
+          <div class="logo-text" style="color:#fff;">Swami Pure Veg <span style="color:rgba(255,255,255,.45);">Pure • Tasty • Healthy</span></div>
+        </a>
+        <p>100% Pure Vegetarian restaurant serving authentic Maharashtrian, South Indian, Punjabi, Chinese & Jain food at Tamblemala, Manchar.</p>
+        <div class="footer-social"><a href="#">f</a><a href="https://www.instagram.com/swami_pure_veg_restarant_/" target="_blank">IG</a><a href="#">▶</a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="reservation.html">Reserve Table</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Our Menu</h4><ul><li><a href="menu.html">South Indian</a></li><li><a href="menu.html">Indian Starters</a></li><li><a href="menu.html">Chinese</a></li><li><a href="menu.html">Main Course</a></li><li><a href="menu.html">Jain Food</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a>Manchar Bypass, Pune-Nashik Hwy</a></li><li><a>Tamblemala, Manchar 412405</a></li><li><a href="tel:+919284000386">+91 92840 00386</a></li><li><a href="/cdn-cgi/l/email-protection#aec7c0c8c1eeddd9cfc3c7dedbdccbd8cbc980c7c0"><span class="__cf_email__" data-cfemail="fb92959d94bb888c9a96928b8e899e8d9e9cd59295">[email&#160;protected]</span></a></li><li><a href="mailto:swamipureveg@gmail.com">swamipureveg@gmail.com</a></li><li><a>Open: 7 AM – 11 PM Daily</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Swami Pure Veg. All rights reserved. 🌿 100% Pure Vegetarian</p>
+      <div><a

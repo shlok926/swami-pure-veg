@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu – Swami Pure Veg, Manchar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="menu">
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">Swami Pure Veg <span>Pure • Tasty • Healthy</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"       data-page="home">Home</a></li>
+      <li><a href="about.html"       data-page="about">About Us</a></li>
+      <li><a href="menu.html"        data-page="menu">Menu</a></li>
+      <li><a href="contact.html"     data-page="contact">Contact</a></li>
+      <li><a href="reservation.html" data-page="reservation" class="nav-cta">Reserve Table</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">🌿 About Us</a>
+  <a href="menu.html">🍽️ Menu</a>
+  <a href="contact.html">📞 Contact</a>
+  <a href="reservation.html">📅 Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<div class="menu-hero">
+  <div class="container">
+    <span class="section-tag">Our Menu</span>
+    <h1 class="section-title">Pure Veg. Every Dish. Every Time.</h1>
+    <div class="divider divider-center"></div>
+    <p class="section-subtitle" style="margin:0 auto;">Explore our extensive menu spanning South Indian, Punjabi, Chinese, Maharashtrian, and Jain cuisines — all freshly prepared and 100% vegetarian.</p>
+    <div style="display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:50px;padding:8px 18px;font-size:.82rem;color:var(--muted);margin-top:24px;font-weight:600;">
+      <div style="width:14px;height:14px;border:2px solid var(--green);border-radius:3px;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><div style="width:6px;height:6px;background:var(--green);border-radius:50%;"></div></div>
+      All items are 100% Pure Vegetarian
+    </div>
+  </div>
+</div>
+
+<!-- MENU TABS -->
+<div style="background:#fff;padding:40px 24px 0;position:sticky;top:74px;z-index:100;border-bottom:2px solid var(--border);">
+  <div class="menu-tabs">
+    <button class="menu-tab active" id="tab-south"   onclick="showMenuTab('south')">🥞 South Indian</button>
+    <button class="menu-tab"       id="tab-starters" onclick="showMenuTab('starters')">🧆 Starters</button>
+    <button class="menu-tab"       id="tab-soup"     onclick="showMenuTab('soup')">🍵 Chinese Soup</button>
+    <button class="menu-tab"       id="tab-chinese"  onclick="showMenuTab('chinese')">🥡 Chinese Starter</button>
+    <button class="menu-tab"       id="tab-main"     onclick="showMenuTab('main')">🍛 Main Course</button>
+  </div>
+</div>
+
+<!-- MENU CONTENT -->
+<section style="background:var(--cream);padding:48px 24px 96px;">
+  <div class="container">
+
+    <!-- SOUTH INDIAN -->
+    <div class="menu-section active" id="menu-south">
+      <div class="menu-category-title">🥞 South Indian</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Sadha Dosa</div><div class="item-desc">Plain crispy dosa with sambar & chutney</div></div></div><div class="item-price">₹70</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Masala Dosa</div><div class="item-desc">Crispy dosa with spiced potato filling</div></div></div><div class="item-price">₹80</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paper Dosa</div><div class="item-desc">Extra thin, crispy paper-style dosa</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Chease Dosa</div><div class="item-desc">Dosa loaded with melted cheese</div></div></div><div class="item-price">₹120</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Cut Dosa</div><div class="item-desc">Dosa cut into pieces, easy to share</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Chease Cut Dosa</div><div class="item-desc">Cut dosa topped with melted cheese</div></div></div><div class="item-price">₹120</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Maisur Dosa</div><div class="item-desc">Mysore-style dosa with spicy red chutney</div></div></div><div class="item-price">₹80</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Loni Spanch Dosa</div><div class="item-desc">Dosa with fresh loni (butter) & spinach</div></div></div><div class="item-price">₹70</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Shezwan Dosa</div><div class="item-desc">Spicy Schezwan sauce dosa</div></div></div><div class="item-price">₹120</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Rava Masala Dosa</div><div class="item-desc">Semolina dosa with masala filling</div></div></div><div class="item-price">₹80</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Spring Dosa</div><div class="item-desc">Spring roll style stuffed dosa</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Onion Uttapa</div><div class="item-desc">Soft uttapa topped with fresh onions</div></div></div><div class="item-price">₹80</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Onion Tomato Uttapa</div><div class="item-desc">Uttapa with onion and tomato topping</div></div></div><div class="item-price">₹80</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Chease Uttapa</div><div class="item-desc">Uttapa loaded with cheese</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Masala Uttapa</div><div class="item-desc">Uttapa with spiced vegetable topping</div></div></div><div class="item-price">₹90</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Coconut Uttapa</div><div class="item-desc">Soft uttapa with fresh coconut</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Udid Vada Samber</div><div class="item-desc">Crispy urad dal vada with sambar</div></div></div><div class="item-price">₹70</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Idali Vada Samber</div><div class="item-desc">Soft idlis + vada with hot sambar</div></div></div><div class="item-price">₹70</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Batata Vada Samber</div><div class="item-desc">Potato vada served with sambar</div></div></div><div class="item-price">₹70</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Idali Fry</div><div class="item-desc">Crispy fried idlis with spices</div></div></div><div class="item-price">₹80</div></div>
+      </div>
+    </div>
+
+    <!-- INDIAN STARTERS -->
+    <div class="menu-section" id="menu-starters">
+      <div class="menu-category-title">🥗 Indian Appetizers</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Rosted Papad</div><div class="item-desc">Lightly roasted crispy papad</div></div></div><div class="item-price">₹20</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Fry Papad</div><div class="item-desc">Deep fried golden crispy papad</div></div></div><div class="item-price">₹25</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Masala Papad</div><div class="item-desc">Papad topped with onion, tomato & spices</div></div></div><div class="item-price">₹40</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Onion Bhaji</div><div class="item-desc">Crispy onion fritters with green chilli</div></div></div><div class="item-price">₹50</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mix Veg Bhaji</div><div class="item-desc">Assorted vegetable fritters</div></div></div><div class="item-price">₹60</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Potato Bhaji</div><div class="item-desc">Crispy potato fritters</div></div></div><div class="item-price">₹50</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Bhaji</div><div class="item-desc">Soft paneer coated & fried to perfection</div></div></div><div class="item-price">₹90</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">French Bhaji</div><div class="item-desc">French fries Indian style</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Chease Bhaji</div><div class="item-desc">Cheese-stuffed bhaji</div></div></div><div class="item-price">₹100</div></div>
+      </div>
+    </div>
+
+    <!-- CHINESE SOUP -->
+    <div class="menu-section" id="menu-soup">
+      <div class="menu-category-title">🍵 Chinese Soup</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Tomato Soup</div><div class="item-desc">Classic hot tomato soup</div></div></div><div class="item-price">₹90</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Manchow Soup</div><div class="item-desc">Spicy Indo-Chinese veg manchow</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Hot & Sour Soup</div><div class="item-desc">Tangy and spicy hot & sour</div></div></div><div class="item-price">₹110</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Lemon Coriander Soup</div><div class="item-desc">Light, refreshing lemon coriander</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Soup</div><div class="item-desc">Rich and earthy mushroom soup</div></div></div><div class="item-price">₹120</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Sweet Corn Soup</div><div class="item-desc">Creamy sweet corn soup</div></div></div><div class="item-price">₹100</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Cream of Mushroom Soup</div><div class="item-desc">Velvety cream of mushroom</div></div></div><div class="item-price">₹110</div></div>
+      </div>
+
+      <div class="menu-category-title" style="margin-top:16px;">🥡 Chinese Starters</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Manchurian Dry/Gravy</div><div class="item-desc">Classic Indo-Chinese Manchurian</div></div></div><div class="item-price">₹140/160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Manchurian Dry/Gravy</div><div class="item-desc">Mushroom in Manchurian sauce</div></div></div><div class="item-price">₹160/170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Chilli Dry/Gravy</div><div class="item-desc">Spicy mushroom chilli</div></div></div><div class="item-price">₹170/180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Baby Corn Chilli</div><div class="item-desc">Crispy baby corn in chilli sauce</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Soyabean Chilli</div><div class="item-desc">Protein-rich soya in chilli</div></div></div><div class="item-price">₹160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom 65 Dry</div><div class="item-desc">Crispy deep fried mushroom 65</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Gobi Manchurian Dry</div><div class="item-desc">Cauliflower in Manchurian sauce</div></div></div><div class="item-price">₹130</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Crispy</div><div class="item-desc">Crispy fried mixed vegetables</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Lollypop</div><div class="item-desc">Crispy vegetable lollipops</div></div></div><div class="item-price">₹150</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Hotpum</div><div class="item-desc">Sizzling paneer in hot sauce</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Chilli Dry/Gravy</div><div class="item-desc">Paneer in classic chilli sauce</div></div></div><div class="item-price">₹180/200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Manchurian Dry/Gravy</div><div class="item-desc">Paneer in Manchurian sauce</div></div></div><div class="item-price">₹170/180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer 65</div><div class="item-desc">Crispy spiced paneer 65</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Sathe</div><div class="item-desc">Paneer satay skewers</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Hotpan</div><div class="item-desc">Paneer sizzler in hotpan</div></div></div><div class="item-price">₹190</div></div>
+      </div>
+    </div>
+
+    <!-- CHINESE STARTERS STANDALONE TAB -->
+    <div class="menu-section" id="menu-chinese">
+      <div class="menu-category-title">🥡 Chinese Starters</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Manchurian Dry/Gravy</div><div class="item-desc">Classic Indo-Chinese Manchurian</div></div></div><div class="item-price">₹140/160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Manchurian Dry/Gravy</div><div class="item-desc">Mushroom in Manchurian sauce</div></div></div><div class="item-price">₹160/170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Chilli Dry/Gravy</div><div class="item-desc">Spicy mushroom chilli</div></div></div><div class="item-price">₹170/180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Baby Corn Chilli</div><div class="item-desc">Crispy baby corn in chilli sauce</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Soyabean Chilli</div><div class="item-desc">Protein-rich soya in chilli</div></div></div><div class="item-price">₹160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom 65 Dry</div><div class="item-desc">Crispy deep fried mushroom 65</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Gobi Manchurian Dry</div><div class="item-desc">Cauliflower in Manchurian sauce</div></div></div><div class="item-price">₹130</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Crispy</div><div class="item-desc">Crispy fried mixed vegetables</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Lollypop</div><div class="item-desc">Crispy vegetable lollipops</div></div></div><div class="item-price">₹150</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Hotpum</div><div class="item-desc">Sizzling paneer in hot sauce</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Chilli Dry/Gravy</div><div class="item-desc">Paneer in classic chilli sauce</div></div></div><div class="item-price">₹180/200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Manchurian Dry/Gravy</div><div class="item-desc">Paneer in Manchurian sauce</div></div></div><div class="item-price">₹170/180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer 65</div><div class="item-desc">Crispy spiced paneer 65</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Sathe</div><div class="item-desc">Paneer satay skewers</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Hotpan</div><div class="item-desc">Paneer sizzler in hotpan</div></div></div><div class="item-price">₹190</div></div>
+      </div>
+    </div>
+
+    <!-- MAIN COURSE -->
+    <div class="menu-section" id="menu-main">
+      <div class="menu-category-title">🍛 Indian Main Course</div>
+      <div class="menu-grid">
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Masala</div><div class="item-desc">Mushrooms in spiced onion-tomato masala</div></div></div><div class="item-price">₹160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Kadhai</div><div class="item-desc">Mushrooms stir-fried in kadhai style</div></div></div><div class="item-price">₹180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Tava</div><div class="item-desc">Tawa-tossed mushrooms with spices</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Lasuni Palak</div><div class="item-desc">Garlic-infused spinach curry</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Bhendi Kurkuri</div><div class="item-desc">Crispy okra with spices</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Mushroom Handi</div><div class="item-desc">Slow-cooked mushrooms in handi</div></div></div><div class="item-price">₹270</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Handi</div><div class="item-desc">Mixed vegetables in signature handi</div></div></div><div class="item-price">₹240</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Handi</div><div class="item-desc">Paneer in rich handi gravy</div></div></div><div class="item-price">₹250</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Kaju Paneer Handi</div><div class="item-desc">Cashew & paneer in creamy handi</div></div></div><div class="item-price">₹300</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Banjara Handi</div><div class="item-desc">Banjara style mixed veg handi</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Masala</div><div class="item-desc">Classic paneer in masala gravy</div></div></div><div class="item-price">₹160</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Tikka Masala</div><div class="item-desc">Grilled paneer in tikka masala gravy</div></div></div><div class="item-price">₹180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Butter Masala</div><div class="item-desc">Rich buttery tomato paneer curry</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Angara Masala</div><div class="item-desc">Smoky charcoal-style paneer</div></div></div><div class="item-price">₹220</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Kaju Masala</div><div class="item-desc">Paneer with cashews in rich gravy</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Tufani</div><div class="item-desc">Spicy tufani style paneer</div></div></div><div class="item-price">₹230</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Tava</div><div class="item-desc">Tawa-cooked paneer with peppers</div></div></div><div class="item-price">₹190</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Pasanda</div><div class="item-desc">Stuffed paneer in creamy gravy</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Kadhai</div><div class="item-desc">Paneer & capsicum in kadhai</div></div></div><div class="item-price">₹180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Chatpata</div><div class="item-desc">Tangy, spicy chatpata paneer</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Patiyala</div><div class="item-desc">Royal Patiala style paneer curry</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Kofta</div><div class="item-desc">Soft paneer koftas in gravy</div></div></div><div class="item-price">₹190</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Makkhanwala</div><div class="item-desc">Buttery paneer in makhani gravy</div></div></div><div class="item-price">₹180</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Peshwai</div><div class="item-desc">Peshwari-style paneer</div></div></div><div class="item-price">₹170</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Paneer Rajwadi</div><div class="item-desc">Royal Rajwadi paneer specialty</div></div></div><div class="item-price">₹200</div></div>
+        <div class="menu-item"><div class="menu-item-left"><div class="veg-dot-sm"></div><div><div class="item-name">Veg Devani Handi</div><div class="item-desc">Special Devani-style mixed veg handi</div></div></div><div class="item-price">₹240</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <div class="container">
+    <h2>Ready to Order? Reserve Your Table!</h2>
+    <p>Walk in or book in advance — we're open every day for lunch & dinner.</p>
+    <a class="btn btn-white" href="reservation.html">📅 Reserve a Table</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" style="display:inline-flex;margin-bottom:16px;"><div class="logo-icon">🌿</div><div class="logo-text" style="color:#fff;">Swami Pure Veg <span style="color:rgba(255,255,255,.45);">Pure • Tasty • Healthy</span></div></a>
+        <p>100% Pure Vegetarian restaurant serving authentic Maharashtrian, South Indian, Punjabi, Chinese & Jain food at Tamblemala, Manchar.</p>
+        <div class="footer-social"><a href="#">f</a><a href="https://www.instagram.com/swami_pure_veg_restarant_/" target="_blank">IG</a><a href="#">▶</a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="reservation.html">Reserve Table</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Our Menu</h4><ul><li><a href="menu.html">South Indian</a></li><li><a href="menu.html">Indian Starters</a></li><li><a href="menu.html">Chinese</a></li><li><a href="menu.html">Main Course</a></li><li><a href="menu.html">Jain Food</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a>Manchar Bypass, Pune-Nashik Hwy</a></li><li><a>Tamblemala, Manchar 412405</a></li><li><a href="tel:+919284000386">+91 92840 00386</a></li><li><a href="/cdn-cgi/l/email-protection#a1c8cfc7cee1d2d6c0ccc8d1d4d3c4d7c4c68fc8cf"><span class="__cf_email__" data-cfemail="3e575058517e4d495f53574e4b4c5b485b59105750">[email&#160;protected]</span></a></li><li><a href="mailto:swamipureveg@gmail.com">swamipureveg@gmail.com</a></li><li><a>Open: 7 AM – 11 PM Daily</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Swami Pure Veg. All rights reserved. 🌿 100% Pure Vegetarian</p><d

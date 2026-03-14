@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – Swami Pure Veg, Manchar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="contact">
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">Swami Pure Veg <span>Pure • Tasty • Healthy</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"       data-page="home">Home</a></li>
+      <li><a href="about.html"       data-page="about">About Us</a></li>
+      <li><a href="menu.html"        data-page="menu">Menu</a></li>
+      <li><a href="contact.html"     data-page="contact">Contact</a></li>
+      <li><a href="reservation.html" data-page="reservation" class="nav-cta">Reserve Table</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">🌿 About Us</a>
+  <a href="menu.html">🍽️ Menu</a>
+  <a href="contact.html">📞 Contact</a>
+  <a href="reservation.html">📅 Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<div class="contact-hero">
+  <div class="contact-hero-inner">
+    <span class="section-tag">Find Us</span>
+    <h1 class="section-title">Come Visit Us at Manchar</h1>
+    <div class="divider"></div>
+    <p class="section-subtitle">We're conveniently located on the Tamblemala road in Manchar — easy to find and always welcoming. Come hungry, leave happy!</p>
+  </div>
+</div>
+
+<!-- CONTACT BODY -->
+<section style="background:#fff;">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <div class="ci-card">
+          <div class="ci-icon">📍</div>
+          <div class="ci-text">
+            <strong>Our Address</strong>
+            <p>Swami Pure Veg Restaurant<br>Manchar Bypass, Pune-Nashik Highway<br>Tamblemala, Manchar, Maharashtra 412405</p>
+          </div>
+        </div>
+        <div class="ci-card">
+          <div class="ci-icon">📞</div>
+          <div class="ci-text">
+            <strong>Phone Numbers</strong>
+            <p><a href="tel:+919284000386">+91 92840 00386</a> (Main)<br><a href="tel:+919151215050">+91 91512 15050</a> (Reservations)</p>
+          </div>
+        </div>
+        <div class="ci-card">
+          <div class="ci-icon">✉️</div>
+          <div class="ci-text">
+            <strong>Email &amp; Social</strong>
+            <p><a href="mailto:swamipureveg@gmail.com">swamipureveg@gmail.com</a><br>
+            <a href="https://www.instagram.com/swami_pure_veg_restarant_/" target="_blank">@swami_pure_veg_restarant_</a> on Instagram</p>
+          </div>
+        </div>
+
+        <div>
+          <strong style="font-size:.9rem;color:var(--green-dark);display:block;margin-bottom:12px;">⏰ Restaurant Hours</strong>
+          <div class="hours-row"><span class="day">Monday – Friday</span><span class="time">7:00 AM – 11:00 PM</span></div>
+          <div class="hours-row"><span class="day">Saturday</span><span class="time">7:00 AM – 11:00 PM</span></div>
+          <div class="hours-row"><span class="day">Sunday</span><span class="time">7:00 AM – 11:00 PM</span></div>
+          <div class="hours-row"><span class="day">Public Holidays</span><span class="time">Open (Special Hours)</span></div>
+        </div>
+
+        <!-- GOOGLE MAP EMBED – Manchar, Maharashtra -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3779.123456789!2d73.9998!3d19.0560!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdbe3b9abf50001%3A0xSwami!2sSwami%20Pure%20Veg%20Restaurant%2C%20Tamblemala%2C%20Manchar%2C%20Maharashtra%20412405!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%"
+            height="260"
+            style="border:0;display:block;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Swami Pure Veg Restaurant – Manchar Bypass, Pune-Nashik Highway, Maharashtra 412405">
+          </iframe>
+        </div>
+        <a href="https://maps.google.com/?q=Swami+Pure+Veg+Restaurant+Tamblemala+Manchar+Maharashtra+412405" target="_blank" class="btn btn-outline" style="padding:10px 24px;font-size:.85rem;display:inline-flex;">📍 Open in Google Maps</a>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="ct-name" placeholder="Full Name"/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="ct-phone" placeholder="+91 XXXXX XXXXX"/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Optional"/>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Inquiry</option>
+              <option>Table Reservation</option>
+              <option>Menu / Food Query</option>
+              <option>Event / Party Booking</option>
+              <option>Jain Food Inquiry</option>
+              <option>Feedback / Complaint</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label>Your Message *</label>
+            <textarea id="ct-msg" placeholder="Aapka message yahaan likhein..." style="min-height:140px;"></textarea>
+          </div>
+        </div>
+        <div class="form-submit" style="margin-top:20px;">
+          <button class="btn btn-primary" onclick="submitContact()">Send Message →</button>
+        </div>
+        <div class="success-msg" id="ct-success">
+          <div class="check">✅</div>
+          <h4>Message Sent!</h4>
+          <p>Shukriya! Aapka message mil gaya. Hum jald hi aapse sampark karenge. 🙏</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOW TO REACH -->
+    <div style="margin-top:64px;background:linear-gradient(135deg,var(--green),var(--green-dark));border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;">
+      <div style="text-align:center;color:#fff;">
+        <div style="font-size:2.5rem;margin-bottom:12px;">🚗</div>
+        <strong style="display:block;margin-bottom:6px;">By Car / Bike</strong>
+        <p style="font-size:.85rem;color:rgba(255,255,255,.7);">Located on Tamblemala Road, Manchar. Ample parking space available in the premises.</p>
+      </div>
+      <div style="text-align:center;color:#fff;">
+        <div style="font-size:2.5rem;margin-bottom:12px;">🚌</div>
+        <strong style="display:block;margin-bottom:6px;">By ST Bus</strong>
+        <p style="font-size:.85rem;color:rgba(255,255,255,.7);">ST buses from Pune (Swargate/Shivajinagar) to Manchar stop. 5-minute auto from Manchar Bus Stand.</p>
+      </div>
+      <div style="text-align:center;color:#fff;">
+        <div style="font-size:2.5rem;margin-bottom:12px;">📍</div>
+        <strong style="display:block;margin-bottom:6px;">From Pune City</strong>
+        <p style="font-size:.85rem;color:rgba(255,255,255,.7);">Approximately 55 km from Pune via NH-60. Around 1.5 hrs drive through scenic Narayangaon route.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <div class="container">
+    <h2>We're Waiting to Serve You!</h2>
+    <p>Pure vegetarian food, warm hospitality, beautiful surroundings — Swami Pure Veg, Manchar</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn btn-white"   href="reservation.html">📅 Reserve a Table</a>
+      <a class="btn btn-outline" style="border-color:rgba(255,255,255,.6);color:#fff;" href="menu.html">🍽️ View Menu</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" style="display:inline-flex;margin-bottom:16px;"><div class="logo-icon">🌿</div><div class="logo-text" style="color:#fff;">Swami Pure Veg <span style="color:rgba(255,255,255,.45);">Pure • Tasty • Healthy</span></div></a>
+        <p>100% Pure Vegetarian restaurant serving authentic Maharashtrian, South Indian, Punjabi, Chinese & Jain food at Tamblemala, Manchar.</p>
+        <div class="footer-social"><a href="#">f</a><a href="https://www.instagram.com/swami_pure_veg_restarant_/" target="_blank">IG</a><a href="#">▶</a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="reservation.html">Reserve Table</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Our Menu</h4><ul><li><a href="menu.html">South Indian</a></li><li><a href="menu.html">Indian Starters</a></li><li><a href="menu.html">Chinese</a></li><li><a href="menu.html">Main Course</a></li><li><a href="menu.html">Jain Food</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a>Manchar Bypass, Pune-Nashik Hwy</a></li><li><a>Tamblemala, Manchar 412405</a></li><li><a href="tel:+919284000386">+91 92840 00386</a></li><li><a href="/cdn-cgi/l/email-protection#e1888f878ea19296808c8891949384978486cf888f"><s
